@@ -320,5 +320,5 @@ If the rules ever become more important than the thinking they protect, the plat
 -----
 
 © Kelvin Chau, 2026
-This work is part of the [Open Meta-Governance Standard (DRAFT)](https://github.com/kfkchau/Open-Meta-Governance-Standard/).
+This work is part of the [SOIL (DRAFT)](https://github.com/kfkchau/SOIL/).
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
